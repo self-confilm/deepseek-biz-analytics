@@ -1,0 +1,252 @@
+{
+  "benchmark_year": 2025,
+  "kmeans_silhouette_score": 0.454,
+  "growth_quality_ranking": [
+    {
+      "ticker": "NVDA",
+      "company_name_cn": "英伟达",
+      "sector": "科技与AI平台",
+      "cluster_label": "AI算力超高利润爆发型",
+      "composite_score": 88.0,
+      "avg_3y_rev_yoy": 101.84,
+      "net_margin_pct": 55.6,
+      "avg_3y_fcf_margin": 45.25,
+      "roe_pct": 101.49,
+      "asset_turnover": 1.36,
+      "capex_intensity_pct": 2.8
+    },
+    {
+      "ticker": "AAPL",
+      "company_name_cn": "苹果公司",
+      "sector": "科技与AI平台",
+      "cluster_label": "科技平台高毛利重投入型",
+      "composite_score": 60.9,
+      "avg_3y_rev_yoy": 1.88,
+      "net_margin_pct": 26.92,
+      "avg_3y_fcf_margin": 25.85,
+      "roe_pct": 171.42,
+      "asset_turnover": 1.15,
+      "capex_intensity_pct": 3.06
+    },
+    {
+      "ticker": "META",
+      "company_name_cn": "Meta平台",
+      "sector": "科技与AI平台",
+      "cluster_label": "科技平台高毛利重投入型",
+      "composite_score": 55.7,
+      "avg_3y_rev_yoy": 19.93,
+      "net_margin_pct": 30.08,
+      "avg_3y_fcf_margin": 29.49,
+      "roe_pct": 30.24,
+      "asset_turnover": 0.63,
+      "capex_intensity_pct": 34.68
+    },
+    {
+      "ticker": "MSFT",
+      "company_name_cn": "微软公司",
+      "sector": "科技与AI平台",
+      "cluster_label": "科技平台高毛利重投入型",
+      "composite_score": 54.2,
+      "avg_3y_rev_yoy": 12.49,
+      "net_margin_pct": 36.15,
+      "avg_3y_fcf_margin": 27.9,
+      "roe_pct": 33.28,
+      "asset_turnover": 0.5,
+      "capex_intensity_pct": 22.91
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name_cn": "谷歌母公司(Alphabet)",
+      "sector": "科技与AI平台",
+      "cluster_label": "科技平台高毛利重投入型",
+      "composite_score": 52.0,
+      "avg_3y_rev_yoy": 12.55,
+      "net_margin_pct": 32.81,
+      "avg_3y_fcf_margin": 20.53,
+      "roe_pct": 35.7,
+      "asset_turnover": 0.77,
+      "capex_intensity_pct": 22.7
+    },
+    {
+      "ticker": "AMZN",
+      "company_name_cn": "亚马逊",
+      "sector": "科技与AI平台",
+      "cluster_label": "科技平台高毛利重投入型",
+      "composite_score": 38.4,
+      "avg_3y_rev_yoy": 11.73,
+      "net_margin_pct": 10.83,
+      "avg_3y_fcf_margin": 3.94,
+      "roe_pct": 22.29,
+      "asset_turnover": 0.99,
+      "capex_intensity_pct": 18.39
+    },
+    {
+      "ticker": "COST",
+      "company_name_cn": "开市客(Costco)",
+      "sector": "全球零售与消费",
+      "cluster_label": "高周转规模零售型",
+      "composite_score": 34.8,
+      "avg_3y_rev_yoy": 6.65,
+      "net_margin_pct": 2.94,
+      "avg_3y_fcf_margin": 2.75,
+      "roe_pct": 30.69,
+      "asset_turnover": 3.75,
+      "capex_intensity_pct": 2.0
+    },
+    {
+      "ticker": "WMT",
+      "company_name_cn": "沃尔玛",
+      "sector": "全球零售与消费",
+      "cluster_label": "高周转规模零售型",
+      "composite_score": 33.3,
+      "avg_3y_rev_yoy": 5.28,
+      "net_margin_pct": 3.07,
+      "avg_3y_fcf_margin": 2.09,
+      "roe_pct": 22.97,
+      "asset_turnover": 2.62,
+      "capex_intensity_pct": 3.74
+    }
+  ],
+  "spearman_correlations": [
+    {
+      "pair": "毛利率 vs 净利率",
+      "x": "gross_margin_pct",
+      "y": "net_margin_pct",
+      "n_samples": 56,
+      "spearman_rho": 0.855,
+      "p_value": 0.0,
+      "significant_005": true
+    },
+    {
+      "pair": "资产周转率 vs 净利率（商业模式权衡）",
+      "x": "asset_turnover",
+      "y": "net_margin_pct",
+      "n_samples": 56,
+      "spearman_rho": -0.707,
+      "p_value": 0.0,
+      "significant_005": true
+    },
+    {
+      "pair": "CapEx强度 vs 自由现金流利润率",
+      "x": "capex_intensity_pct",
+      "y": "fcf_margin_pct",
+      "n_samples": 54,
+      "spearman_rho": 0.27,
+      "p_value": 0.048533,
+      "significant_005": true
+    },
+    {
+      "pair": "研发强度 vs 毛利率（技术护城河）",
+      "x": "rd_intensity_pct",
+      "y": "gross_margin_pct",
+      "n_samples": 35,
+      "spearman_rho": 0.586,
+      "p_value": 0.000219,
+      "significant_005": true
+    }
+  ],
+  "revenue_cagr_and_forecasts": [
+    {
+      "ticker": "NVDA",
+      "company_name_cn": "英伟达",
+      "cagr_2019_2025_pct": 64.45,
+      "log_trend_cagr_pct": 64.2,
+      "r_squared": 0.961,
+      "rev_2025_musd": 215938.0,
+      "pred_2026_musd": 304615.1,
+      "actual_2026_musd": null,
+      "backtest_diff_pct": null,
+      "pred_2027_musd": 500176.9
+    },
+    {
+      "ticker": "META",
+      "company_name_cn": "Meta平台",
+      "cagr_2019_2025_pct": 19.02,
+      "log_trend_cagr_pct": 17.71,
+      "r_squared": 0.966,
+      "rev_2025_musd": 200966.0,
+      "pred_2026_musd": 231712.1,
+      "actual_2026_musd": null,
+      "backtest_diff_pct": null,
+      "pred_2027_musd": 272759.1
+    },
+    {
+      "ticker": "AMZN",
+      "company_name_cn": "亚马逊",
+      "cagr_2019_2025_pct": 16.93,
+      "log_trend_cagr_pct": 15.44,
+      "r_squared": 0.944,
+      "rev_2025_musd": 716924.0,
+      "pred_2026_musd": 872006.3,
+      "actual_2026_musd": null,
+      "backtest_diff_pct": null,
+      "pred_2027_musd": 1006675.5
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name_cn": "谷歌母公司(Alphabet)",
+      "cagr_2019_2025_pct": 16.41,
+      "log_trend_cagr_pct": 16.24,
+      "r_squared": 0.958,
+      "rev_2025_musd": 402836.0,
+      "pred_2026_musd": 484988.4,
+      "actual_2026_musd": null,
+      "backtest_diff_pct": null,
+      "pred_2027_musd": 563762.0
+    },
+    {
+      "ticker": "MSFT",
+      "company_name_cn": "微软公司",
+      "cagr_2019_2025_pct": 14.38,
+      "log_trend_cagr_pct": 14.24,
+      "r_squared": 0.994,
+      "rev_2025_musd": 281724.0,
+      "pred_2026_musd": 322741.4,
+      "actual_2026_musd": 331839.0,
+      "backtest_diff_pct": 2.74,
+      "pred_2027_musd": 368690.7
+    },
+    {
+      "ticker": "COST",
+      "company_name_cn": "开市客(Costco)",
+      "cagr_2019_2025_pct": 10.32,
+      "log_trend_cagr_pct": 10.62,
+      "r_squared": 0.965,
+      "rev_2025_musd": 275235.0,
+      "pred_2026_musd": 317317.3,
+      "actual_2026_musd": 303154.0,
+      "backtest_diff_pct": -4.67,
+      "pred_2027_musd": 351001.7
+    },
+    {
+      "ticker": "AAPL",
+      "company_name_cn": "苹果公司",
+      "cagr_2019_2025_pct": 8.14,
+      "log_trend_cagr_pct": 8.03,
+      "r_squared": 0.782,
+      "rev_2025_musd": 416161.0,
+      "pred_2026_musd": 476666.1,
+      "actual_2026_musd": 478834.0,
+      "backtest_diff_pct": 0.45,
+      "pred_2027_musd": 514955.4
+    },
+    {
+      "ticker": "WMT",
+      "company_name_cn": "沃尔玛",
+      "cagr_2019_2025_pct": 5.27,
+      "log_trend_cagr_pct": 5.29,
+      "r_squared": 0.994,
+      "rev_2025_musd": 713163.0,
+      "pred_2026_musd": 752513.5,
+      "actual_2026_musd": null,
+      "backtest_diff_pct": null,
+      "pred_2027_musd": 792303.9
+    }
+  ],
+  "charts": [
+    "C:\\Users\\周源晟\\.gemini\\antigravity\\scratch\\deepseek-biz-analytics\\output\\charts\\01_revenue_profit_pool.png",
+    "C:\\Users\\周源晟\\.gemini\\antigravity\\scratch\\deepseek-biz-analytics\\output\\charts\\02_dupont_and_clusters.png",
+    "C:\\Users\\周源晟\\.gemini\\antigravity\\scratch\\deepseek-biz-analytics\\output\\charts\\03_ai_capex_vs_fcf.png",
+    "C:\\Users\\周源晟\\.gemini\\antigravity\\scratch\\deepseek-biz-analytics\\output\\charts\\04_growth_score_and_forecast.png"
+  ]
+}

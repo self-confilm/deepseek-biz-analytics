@@ -1,0 +1,19 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 敏感配置（严禁将真实 API Key 上传到 GitHub！）
+.env
+.env.local
+
+# 大体积公开 API 原始缓存（运行 python -m src.run_pipeline --refresh-api 可随时重拉）
+data/raw/
+
+# IDE 与系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
